@@ -1,0 +1,7 @@
+* 013f8c3 (HEAD -> main) Recria merge após reset soft
+* 7524eeb Recria merge após reset soft
+* 2fa91c4 feature de pontos de coleta 12345
+* 914a79e feature de pontos de coleta
+* 64cc147 adicionado de novo
+* 28efbf5 adiciona a descrição ao README.md
+* 049b774 o limpa manaus é um sistema de coleta de residuos
