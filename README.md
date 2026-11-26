@@ -1,2 +1,1 @@
-limpa-manaus-allan
-monitoramento em tempo real
+versao da feature
